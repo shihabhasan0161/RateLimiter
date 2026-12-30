@@ -1,8 +1,3 @@
-"""
-Mini Rate Limiter - Sliding Window Log Method
-O(n) time complexity
-"""
-
 from collections import deque, OrderedDict
 import time
 from collections.abc import Callable
